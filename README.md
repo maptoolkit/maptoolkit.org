@@ -39,10 +39,7 @@ For style options and license terms see [maptoolkit.org](https://maptoolkit.org/
 
 ## Limitations
 
-The Community License is intentionally scoped to public-facing front-end use. The following capabilities are **not** part of the free service and are only available under the [Maptoolkit Enterprise License](https://www.maptoolkit.com):
-
-**Usage**
-- No use behind authentication (no use for internal tools, behind paywalls, in intranets)
+The Community License is intentionally scoped to front-end use. The following capabilities are **not** part of the free service and are only available under the [Maptoolkit Enterprise License](https://www.maptoolkit.com):
 
 **Service**
 - No SLA - community service is best-effort
